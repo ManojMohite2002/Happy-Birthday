@@ -20,7 +20,10 @@ $("document").ready(function () {
     ];
     var start = vw - (ids.length * bw) / 2;
     $.each(ids, function (i, id) {
-      $(id).animate({ top: 240, left: start + i * bw }, 500);
+      $(id).animate(
+        { top: $(window).width() < 600 ? 170 : 240, left: start + i * bw },
+        500,
+      );
     });
   }
   $(window).resize(function () {
