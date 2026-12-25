@@ -1,14 +1,14 @@
 {
   "name": "birthday",
   "version": "1.0.0",
-  "description": "Birthday greetings..",
+  "description": "Interactive birthday greeting with music, animated balloons and a candlelit cake",
   "main": " ",
   "scripts": {
     "server-node": "http-server -p 8081"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ayusharma/birthday.git"
+    "url": "git+https://github.com/ManojMohite2002/Happy-Birthday.git"
   },
   "keywords": [
     "Birthday"
@@ -16,10 +16,13 @@
   "author": "Ayush Sharma",
   "license": "WTFPL",
   "bugs": {
-    "url": "https://github.com/ayusharma/birthday/issues"
+    "url": "https://github.com/ManojMohite2002/Happy-Birthday/issues"
   },
-  "homepage": "https://github.com/ayusharma/birthday#readme",
+  "homepage": "https://manojmohite2002.github.io/Happy-Birthday/",
   "dependencies": {
     "http-server": "^0.11.1"
-  }
+  },
+  "contributors": [
+    "Manoj Mohite"
+  ]
 }
